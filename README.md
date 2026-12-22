@@ -4,7 +4,7 @@
 
 <h1>Percursa</h1>
 
-<h3>O seu consultório, organizado com calma.</h3>
+<h3>Mais tempo para a escuta.</h3>
 
 <p>Agenda, prontuário e financeiro para psicoterapeutas.<br>Da primeira entrevista à próxima sessão, acompanhe o percurso de cada paciente.</p>
 
@@ -128,5 +128,7 @@ Crie uma conta gratuita e abra o paciente de exemplo. Leia uma evolução, veja 
 <p><strong><a href="https://percursa.anunezone.com/app">Abrir o Percursa →</a></strong></p>
 
 <p><a href="https://percursa.anunezone.com">Site oficial</a>　·　<a href="https://percursa.anunezone.com/ajuda">Central de ajuda</a>　·　<a href="https://percursa.anunezone.com/privacidade">Privacidade</a>　·　<a href="https://percursa.anunezone.com/termos">Termos de uso</a></p>
+
+<p>Um projeto da <a href="https://www.anunezone.com/"><strong>ANUNEZONE</strong></a></p>
 
 </div>
