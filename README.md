@@ -42,7 +42,7 @@ Anote livremente, destaque um trecho importante e organize a evolução em sete 
 
 **03　Depois**
 
-Conclua a sessão para gerar a cobrança. A evolução fica no histórico numerado e o valor entra no controle financeiro do consultório.
+Ao concluir a sessão, a evolução entra no histórico numerado. Se você definiu um valor por sessão, o Percursa também registra a cobrança no financeiro.
 
 </td>
 </tr>
@@ -66,7 +66,7 @@ Na sessão seguinte, o ponto continua visível junto ao novo registro. Para reve
 | **Preparar o dia** | Agenda diária com visão da semana, confirmações, reagendamentos e registro de faltas. |
 | **Rever um caso** | Anamnese, evoluções numeradas, pontos de acompanhamento e documentos reunidos por paciente. |
 | **Organizar as anotações** | Notas livres com títulos, listas e grifos ao lado dos campos de evolução. |
-| **Conferir os recebimentos** | Pagamentos pendentes e recebidos, valores em atraso, total do mês e lançamentos avulsos. |
+| **Conferir os recebimentos** | Cobranças pendentes e em atraso, lançamentos avulsos e total recebido no mês. |
 | **Guardar uma cópia** | PDF em formato A4 de uma sessão específica ou do prontuário completo, com cabeçalho e seções numeradas. |
 
 ## Planos
@@ -86,6 +86,15 @@ O exemplo fictício fica fora da contagem. Pacientes pausados, encerrados ou na 
 **[Criar minha conta gratuita →](https://percursa.anunezone.com/app)**
 
 ## Dúvidas frequentes
+
+<details>
+<summary><strong>Como registro o pagamento de uma sessão?</strong></summary>
+
+No financeiro, marque a cobrança como paga e confira a data do recebimento. Se a sessão venceu em março e o paciente pagou em abril, o valor entra no total recebido em abril.
+
+Esse registro é interno. O Percursa não envia uma cobrança ao paciente. O Mercado Pago processa a assinatura do próprio Percursa.
+
+</details>
 
 <details>
 <summary><strong>Preciso instalar o Percursa?</strong></summary>
