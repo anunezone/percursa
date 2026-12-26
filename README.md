@@ -8,7 +8,7 @@
 
 <p>Agenda, prontuário e financeiro para psicoterapeutas.<br>Da primeira entrevista à próxima sessão, acompanhe o percurso de cada paciente.</p>
 
-<p><strong><a href="https://percursa.anunezone.com/app">Começar gratuitamente →</a></strong>　 ·　 <a href="https://percursa.anunezone.com/#como-funciona">Ver como funciona</a>　 ·　 <a href="#planos">Comparar planos</a></p>
+<p><strong><a href="https://percursa.anunezone.com/app#cadastro">Começar gratuitamente →</a></strong>　 ·　 <a href="https://percursa.anunezone.com/#como-funciona">Ver como funciona</a>　 ·　 <a href="#planos">Comparar planos</a></p>
 
 <sub>NO CELULAR E NO COMPUTADOR　 ·　 SINCRONIZAÇÃO NA NUVEM　 ·　 EXPORTAÇÃO EM PDF</sub>
 
@@ -61,6 +61,10 @@ Na sessão seguinte, o ponto continua visível junto ao novo registro. Para reve
 
 ## A rotina do consultório em um só lugar
 
+Em **Início**, confira a agenda de hoje e o próximo atendimento. A seção **Pendências** reúne as evoluções em rascunho, os pagamentos em aberto e as anamneses que você ainda precisa iniciar.
+
+No celular, use a barra inferior para alternar entre **Início**, **Agenda**, **Sessões** e **Clientes**. Toque em **Mais** para acessar o financeiro, os documentos e a ajuda.
+
 | Quando você precisa… | O que encontra no Percursa |
 | --- | --- |
 | **Preparar o dia** | Agenda diária com visão da semana, confirmações, reagendamentos e registro de faltas. |
@@ -71,7 +75,7 @@ Na sessão seguinte, o ponto continua visível junto ao novo registro. Para reve
 
 ## Planos
 
-**Experimente com um paciente fictício já preenchido.** Explore o prontuário e veja como uma sessão se conecta à seguinte antes de cadastrar seus pacientes.
+No primeiro acesso, abra **Paciente exemplo** na tela inicial. Explore o prontuário fictício e veja como uma sessão se conecta à seguinte antes de cadastrar seus pacientes.
 
 | | Gratuito | Assinatura |
 | :--- | :---: | :---: |
@@ -83,9 +87,16 @@ Na sessão seguinte, o ponto continua visível junto ao novo registro. Para reve
 
 O exemplo fictício fica fora da contagem. Pacientes pausados, encerrados ou na lixeira contam até a exclusão definitiva. Para guardar mais de dois pacientes reais, faça a assinatura pelo Mercado Pago.
 
-**[Criar minha conta gratuita →](https://percursa.anunezone.com/app)**
+**[Criar minha conta gratuita →](https://percursa.anunezone.com/app#cadastro)**
 
 ## Dúvidas frequentes
+
+<details>
+<summary><strong>Esqueci minha senha. Como volto a entrar?</strong></summary>
+
+Abra a [recuperação de senha](https://percursa.anunezone.com/app#recuperar), informe o e-mail da sua conta e selecione **Enviar link**. Use o link recebido para definir uma nova senha. Se precisar de ajuda, consulte a [Central de ajuda](https://percursa.anunezone.com/ajuda).
+
+</details>
 
 <details>
 <summary><strong>Como registro o pagamento de uma sessão?</strong></summary>
